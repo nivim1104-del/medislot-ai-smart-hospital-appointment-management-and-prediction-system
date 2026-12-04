@@ -147,15 +147,18 @@ The following image filenames are visible in the project folder screenshot:
 
 ### Category Analysis
 
-![Category Analysis](Visualizations/Category%20Analysis.png)
+<img width="1042" height="308" alt="Category Analysis" src="https://github.com/user-attachments/assets/88ce6462-d0a9-4a00-b014-869fd7f13298" />
+
 
 ### Correlation Analysis
 
-![Correlation Analysis](Visualizations/Correlation%20Analysis.png)
+<img width="820" height="637" alt="Correlation Analysi" src="https://github.com/user-attachments/assets/280fd07a-242e-41ba-9d3d-48b643778264" />
+
 
 ### Trend Analysis
 
-![Trend Analysis](Visualizations/Trend%20Analysis.png)
+<img width="1032" height="276" alt="Trend Analysis" src="https://github.com/user-attachments/assets/ae7c0428-9f65-4f73-b426-962a99a93877" />
+
 
 The distribution-analysis image is also visible in the folder, but its complete filename is not readable in the supplied screenshot. Add its image link after confirming the exact filename.
 
