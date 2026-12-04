@@ -160,7 +160,9 @@ The following image filenames are visible in the project folder screenshot:
 <img width="1032" height="276" alt="Trend Analysis" src="https://github.com/user-attachments/assets/ae7c0428-9f65-4f73-b426-962a99a93877" />
 
 
-The distribution-analysis image is also visible in the folder, but its complete filename is not readable in the supplied screenshot. Add its image link after confirming the exact filename.
+### Distribution Analysis 
+
+<img width="1037" height="372" alt="Distribution Analysis¶" src="https://github.com/user-attachments/assets/74ee68ee-b693-43fa-880a-b630706ee29a" />
 
 ## Project Folder Structure
 
