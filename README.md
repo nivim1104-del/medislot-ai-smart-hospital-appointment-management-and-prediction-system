@@ -166,7 +166,7 @@ The following image filenames are visible in the project folder screenshot:
 
 ## Project Folder Structure
 
-The following structure is based on the supplied VS Code project screenshot. Some notebook and documentation filenames are truncated in that screenshot, so they are described by purpose rather than guessed.
+The current project is organized into separate data-processing and visualization stages.
 
 ```
 MediSlot-AI/
